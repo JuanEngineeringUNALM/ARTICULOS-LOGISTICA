@@ -1,0 +1,11 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fF0000;
+    text-align: center;
+    margin : 20px; 
+}
+
+li {
+    list-style-type: none;
+    margin: 12px 0;
+}
